@@ -1,6 +1,6 @@
 Welcome to the CoDist wiki!
 
-Spring 2022 Project 1.
+Spring 2022 Project 1 Roadmap.
 
 Our task was to develop a distributed system consisting of at least 3 microservices and 1 database technology. We were decided on the the type of architecture and the services we will be using for the project. We have mentioned below the Iterations of the architecture that was revised over the two weeks. After the announcement of the rules specific to the 4 member team, where they where needed to have 4 microservices and 2 database technologies, we had to carefully think of what service will be used for what and rethink the tech stack we will be using.
 
@@ -22,5 +22,12 @@ There were other changes as well. It is shown below.
 
 We switched to Java, but now we realized that there is too much communication between microservices and not a single point. The reason that this might not be a good idea was if we where to scale the system, it would need to group the microservices together to form a group and then the group would need to be replicated horizontally. So we decided that there will be only one single point of Contact between other Microservices and that role was assigned to API Gateway. It would do the heavy loading of routing, checking from registry if the user is authorized to make a specific request or not. 
 
-After the announcement for the requirements of at least 4 Microservices and 2 database technologies, we decided to ditch the Data Ingestor that was written in Python and moved to 
+After the announcement for the requirements of at least 4 Microservices and 2 database technologies, we decided to ditch the Data Ingestor that was written in Python and include its working to Plotting service, and move the Logging activities from Registry to another Microservice that would be built in GO and connect to PostgreSQL for storing the database. Its ease of use and familiarity to attributed to its selection.
+
+Now there would be an argument as to that a Non Relational Database would be better to store the User history and logs, that was the reason we went with MongoDB in the first place, but now we had to use another Database and most of our features such as Oauth, JWT were already written, so we decided to switch just the User-History to PostgreSQL.
+
+This is the architecture we went with.
+
+![Iteration 3](https://res.cloudinary.com/dzlhjgubi/image/upload/v1644192886/WhatsApp_Image_2022-02-06_at_17.57.26_ofs0b8.jpg)
+
 
