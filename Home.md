@@ -30,6 +30,7 @@ Now there would be an argument as to that a Non Relational Database would be bet
 
 This is the architecture we went with.
 
+ITERATION 3
 ![Iteration 3](https://res.cloudinary.com/dzlhjgubi/image/upload/v1644192886/WhatsApp_Image_2022-02-06_at_17.57.26_ofs0b8.jpg)
 
 
