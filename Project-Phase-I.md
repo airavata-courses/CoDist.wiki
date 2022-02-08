@@ -36,8 +36,12 @@ This is the final architecture we went with.
 ITERATION 3
 ![Iteration 3](https://res.cloudinary.com/dzlhjgubi/image/upload/v1644192886/WhatsApp_Image_2022-02-06_at_17.57.26_ofs0b8.jpg)
 
+ITERATION 4
 
-## PLotting Microservice
+![Iteration 4](https://user-images.githubusercontent.com/38610661/152897308-cc3cee65-d00f-4af1-8496-125786bba6ef.jpeg)
+
+
+## Plotting Microservice
 
 The Installation procedure and the API details is written in the README of `dev-plotting` branch.
 
