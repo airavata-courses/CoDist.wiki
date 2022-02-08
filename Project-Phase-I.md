@@ -1,4 +1,27 @@
 # CoDist
+
+
+## Docker Installation Procedure (Run with Docker)
+
+- Install Docker and Docker-compose
+
+# Pull docker images from account: tanukansaldocker123 ( Multiple images created for multiple processor configurations )
+- docker pull tanukansaldocker123/codist-gateway:arm64 || docker pull tanukansaldocker123/codist-gateway:amd64
+- docker pull tanukansaldocker123/codist-registry:arm64 || docker pull tanukansaldocker123/codist-registry:amd64
+- docker pull tanukansaldocker123/codist-plotting:arm64 || docker pull tanukansaldocker123/codist-plotting:amd64
+- docker pull tanukansaldocker123/codist-history:arm64 || docker pull tanukansaldocker123/codist-history:amd64
+- docker pull tanukansaldocker123/codist-postgres:arm64 || docker pull tanukansaldocker123/codist-postgres:amd64
+- docker pull tanukansaldocker123/codist-frontend:arm64 || docker pull tanukansaldocker123/codist-frontend:amd64
+- docker pull mongo:5.0.5-focal
+
+- Create local folders for Mongo and Postgres volumes, and add to .yml file accordinly.
+
+### Run yml file
+- docker-compose  -f stackMac.yml up -d || docker-compose  -f stackWindows.yml up -d
+
+
+
+
 ## Project Overview
 
 This project provides an interface to plot historical data provided by NEXRAD AWS based on the user’s input (date, time and radar fields). It makes use of  a microservice based architecture to allocate separate functionality to each microservice. As a group with 4 members we have used 4 programming languages and two databases to build this system. The provided functionalities include user registration, logging history, editable inputs and the plotting image.
