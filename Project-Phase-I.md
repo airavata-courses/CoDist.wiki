@@ -5,7 +5,9 @@ Welcome to the CoDist wiki!
 
 Spring 2022 Project 1 Roadmap.
 
-Our task was to develop a distributed system consisting of at least 3 microservices and 1 database technology. We were decided on the the type of architecture and the services we will be using for the project. We have mentioned below the Iterations of the architecture that was revised over the two weeks. After the announcement of the rules specific to the 4 member team, where they where needed to have 4 microservices and 2 database technologies, we had to carefully think of what service will be used for what and rethink the tech stack we will be using.
+## Project Overview
+
+This project provides an interface to plot historical data provided by NEXRAD AWS based on the user’s input (date, time and radar fields). It makes use of  a microservice based architecture to allocate separate functionality to each microservice. As a group with 4 members we have used 4 programming languages and two databases to build this system. The provided functionalities include user registration, logging history, editable inputs and the plotting image.
 
 ### ITERATION 1
 ![Iteration 1](https://res.cloudinary.com/dzlhjgubi/image/upload/v1644188496/WhatsApp_Image_2022-01-23_at_20.14.40_cdexts.jpg)
