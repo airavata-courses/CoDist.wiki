@@ -34,17 +34,12 @@ Now there would be an argument as to that a Non Relational Database would be bet
 This is the final architecture we went with.
 
 ITERATION 3
-![Iteration 3](https://res.cloudinary.com/dzlhjgubi/image/upload/v1644192886/WhatsApp_Image_2022-02-06_at_17.57.26_ofs0b8.jpg)
-
-ITERATION 4
-
-![Iteration 4](https://user-images.githubusercontent.com/38610661/152897308-cc3cee65-d00f-4af1-8496-125786bba6ef.jpeg)
+![Iteration 3](https://user-images.githubusercontent.com/38610661/152897308-cc3cee65-d00f-4af1-8496-125786bba6ef.jpeg)
 
 
 ## Plotting Microservice
 
-The Installation procedure and the API details is written in the README of `dev-plotting` branch.
-
+The API details is written in the readme of dev-plotting [branch](https://github.com/airavata-courses/CoDist/tree/dev-plotting)
 This will include the code references and the libraries we used in this service and the reason behind their choosing.
 
 * To access and download the AWS S3 data based on the required parameter we used  [Nexradraws](https://nexradaws.readthedocs.io/en/latest/Tutorial.html#Tutorial) library.
