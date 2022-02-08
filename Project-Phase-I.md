@@ -7,7 +7,7 @@ Spring 2022 Project 1 Roadmap.
 
 Our task was to develop a distributed system consisting of at least 3 microservices and 1 database technology. We were decided on the the type of architecture and the services we will be using for the project. We have mentioned below the Iterations of the architecture that was revised over the two weeks. After the announcement of the rules specific to the 4 member team, where they where needed to have 4 microservices and 2 database technologies, we had to carefully think of what service will be used for what and rethink the tech stack we will be using.
 
-ITERATION 1
+### ITERATION 1
 ![Iteration 1](https://res.cloudinary.com/dzlhjgubi/image/upload/v1644188496/WhatsApp_Image_2022-01-23_at_20.14.40_cdexts.jpg)
 
 In the initial days of the first week we decided to go with this architecture, where the microservices
@@ -22,7 +22,7 @@ As we were developing and focusing on the architecture, and after discussion wit
 
 There were other changes as well. It is shown below.
 
-ITERATION 2
+### ITERATION 2
 ![Iteration 2](https://res.cloudinary.com/dzlhjgubi/image/upload/v1644188427/WhatsApp_Image_2022-01-21_at_22.10.37_avmfdk.jpg)
 
 We switched to Java, but now we realized that there is too much communication between microservices and not through a single point. The reason that this might not be a good idea was if we where to scale the system, it would need to group the microservices together to form a group and then the group would need to be replicated horizontally. So we decided that there will be only one single point of Contact between other Microservices and that role was assigned to API Gateway. It would do the heavy loading of routing, checking from registry if the user is authorized to make a specific request or not. 
@@ -33,7 +33,7 @@ Now there would be an argument as to that a Non Relational Database would be bet
 
 This is the final architecture we went with.
 
-ITERATION 3
+### ITERATION 3
 ![Iteration 3](https://user-images.githubusercontent.com/38610661/152897308-cc3cee65-d00f-4af1-8496-125786bba6ef.jpeg)
 
 
