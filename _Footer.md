@@ -1,16 +1,32 @@
 # Project overview:
 
 Project 3 is an extension of the previous phase to include the new dataset MERRA-2 and plot the image for the merra data. 
-We selected the attribute 'Temperature of lowest model layer' from the NASA GSFC MERRA dataset. The dataset has 3 major attributes. 
+We selected the attribute 'Temperature of lowest model layer' from the NASA GSFC MERRA dataset. 
 
+
+Highlights of project phase 3:
+
+1. Extension of an existing project to include additional services which are independent of the existing services.
+2. Using a messaging tool RabbitMQ for communication between new services. 
+3. Conversion of merra data netCDF4 format to cloud-friendly data format. (We did it in CSV format)
+4. Implement CI-CD this includes:
+> Contenarization of each microservice using docker 
+> Use containerization for docker deployment 
+> Able to trigger build and live deployment through Github
+> Deployment of systems in jetstream2   
+5. Radar and satellite visualization in UI
+
+
+Information about the MERRA dataset: 
+The dataset has 3 major attributes. 
 1. Longitude 
 2. Latitude 
-3. TLML values
+3. TLML values (Selected for this project among various other attributes)
+
 
 System architecture: 
 
 We extended the existing architecture and added two more services namely, MERRA-Data-Ingestor and MERRA-Plotting.
-
 MERRA-Data-Ingestor functionalities:[MERRA data ingestion-Python](https://github.com/airavata-courses/CoDist/tree/dev-merra-data-ingestion)
 
 
@@ -39,8 +55,6 @@ Architecture diagram:
 ![Blank diagram (6)](https://user-images.githubusercontent.com/94020074/162367820-2b068335-2dba-4b68-addf-787906fa577d.png)
 
   
-
-
 Information about each system can be found in the below urls: 
 
 
