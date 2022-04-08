@@ -10,10 +10,10 @@ Highlights of project phase 3:
 2. Using a messaging tool RabbitMQ for communication between new services. 
 3. Conversion of merra data netCDF4 format to cloud-friendly data format. (We did it in CSV format)
 4. Implement CI-CD this includes:
-> Contenarization of each microservice using docker 
-> Use containerization for docker deployment 
-> Able to trigger build and live deployment through Github
-> Deployment of systems in jetstream2   
+    > Contenarization of each microservice using docker 
+    > Use containerization for docker deployment 
+    > Able to trigger build and live deployment through Github
+    > Deployment of systems in jetstream2   
 5. Radar and satellite visualization in UI
 
 
