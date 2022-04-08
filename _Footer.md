@@ -11,14 +11,17 @@ System architecture:
 
 We extended the existing architecture and added two more services namely, MERRA-Data-Ingestor and MERRA-Plotting.
 
-MERRA-Data-Ingestor functionalities:
+MERRA-Data-Ingestor functionalities:[MERRA data ingestion-Python](https://github.com/airavata-courses/CoDist/tree/dev-merra-data-ingestion)
+
+
 1. Fetch MERRA data from the server in netCDF4 form.
 2. Convert data into a cloud-friendly format (CSV).
 3. Upload .csv format file to S3 bucket.
 4. Send the name of the file uploaded to S3 and the userId to the MERRA-plotting service using rabbitMQ producer.
 5. Send the image url received from Merra-plotting to API gateway.
 
-MERRA-Plotting functionalities:
+MERRA-Plotting functionalities: [MERRA data plotting Microservice - Python](https://github.com/airavata-courses/CoDist/tree/dockerChangesMerraPlotting)
+
 1. Receive the name of the CSV file in S3 and userId in the service using rabbitMQ consumer
 2. Fetch CSV file from S3 bucket 
 3. Plot the graph and upload the plotted image to Cloudinary
@@ -40,12 +43,12 @@ Architecture diagram:
 
 Information about each system can be found in the below urls: 
 
-Frontend - ReactJS 
-API Gateway - Java Spring Boot
-Plotting Microservice - Python Flask
-History Microservice - Golang
-Registry Microservice - NodeJS
-MERRA data plotting Microservice - Python
-MERRA data ingestion-Python
 
+- [Frontend - ReactJS](https://github.com/airavata-courses/CoDist/tree/basic_ui)
+- [API Gateway - Java Spring Boot](https://github.com/airavata-courses/CoDist/tree/dev-api-gateway)
+- [Plotting Microservice - Python Flask](https://github.com/airavata-courses/CoDist/tree/dev-plotting)
+- [History Microservice - Golang](https://github.com/airavata-courses/CoDist/tree/dev-history-service)
+- [Registry Microservice - NodeJS](https://github.com/airavata-courses/CoDist/tree/dev-registry)
+- [MERRA data plotting Microservice - Python](https://github.com/airavata-courses/CoDist/tree/dockerChangesMerraPlotting)
+- [MERRA data ingestion-Python](https://github.com/airavata-courses/CoDist/tree/dev-merra-data-ingestion)
 
