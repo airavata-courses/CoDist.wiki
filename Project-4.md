@@ -131,6 +131,7 @@ Follow instructions in UI which is hosted on 443 to generate vault token.
 ## MySQL Deployment
 
 ```
+cd mysql
 kubectl apply -f pv.yaml,pv1.yaml
 helm install mysql bitnami/mysql -f values.yaml -n custos --version 8.8.8
 ```
