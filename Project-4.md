@@ -136,7 +136,8 @@ kubectl apply -f pv.yaml,pv1.yaml
 helm install mysql bitnami/mysql -f values.yaml -n custos --version 8.8.8
 ```
 
+## Custos Deployment
 
+Currently we are getting an error on Custos deployment.
 
-
-
+![image](https://user-images.githubusercontent.com/38610661/167042218-e4d0cd24-a866-4a42-98a3-f46ce084fb8f.png)
