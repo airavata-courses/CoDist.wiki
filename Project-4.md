@@ -1,1 +1,3 @@
-This is how we deployed the current custos environment. We were tasked to deploy the [custos](https://github.com/apache/airavata-custos) system on Jetstream 2, after a long process of trying and a lot of pain staking networking issues, we cam to the conclusion by taking to Isuru, that the whole system is tested to be deployed on Jetstream 1. So we switched to that.
+This is how we deployed the current custos environment. We were tasked to deploy the [custos](https://github.com/apache/airavata-custos) system on Jetstream 2, after a long process of trying and a lot of pain staking networking issues, we came to the conclusion by talking to Isuru, that the whole system is tested to be deployed on Jetstream 1. So we switched to that.
+
+## Custos Deployment on Jetstream 1
