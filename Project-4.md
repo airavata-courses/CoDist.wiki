@@ -1,4 +1,5 @@
 This is how we deployed the current custos environment. We were tasked to deploy the [custos](https://github.com/apache/airavata-custos) system on Jetstream 2, after a long process of trying and a lot of painstaking networking issues, we came to the conclusion by talking to Isuru, that the whole system is tested to be deployed on Jetstream 1. So we switched to that.
+We were able to deploy CUSTOS.
 
 ### The issues that we faced on Jetstream 1:
 
@@ -137,7 +138,49 @@ helm install mysql bitnami/mysql -f values.yaml -n custos --version 8.8.8
 ```
 
 ## Custos Deployment
+These are the pods for the deployment.
 
-Currently we are getting an error on Custos deployment.
+The Master Domain: https://js-169-57.jetstream-cloud.org
 
-![image](https://user-images.githubusercontent.com/38610661/167042218-e4d0cd24-a866-4a42-98a3-f46ce084fb8f.png)
+![image](https://user-images.githubusercontent.com/30310911/167186827-b3f399d9-8e9b-4399-a799-b88985369a58.png)
+
+
+
+You can send a POST request: https://js-169-57.jetstream-cloud.org:32649/tenant-management/v1.0.0/oauth2/tenant
+with the body
+
+```
+{
+    "client_name":"test1",
+    "requester_email":"arudrawa@iu.edu",
+    "admin_username":"test",
+    "admin_first_name":"test",
+    "admin_last_name":"test",
+    "admin_email":"test@iu.edu",
+    "contacts":["arudrawa@iu.edu","tkansal@iu.edu"],
+    "redirect_uris":["http://localhost:8080/callback*",
+    "https://js-169-57.jetstream-cloud.org/callback*"],
+    "scope":"openid profile email org.cilogon.userinfo",
+    "domain":"js-169-57.jetstream-cloud.org",
+    "admin_password":"test",
+    "client_uri":"https://js-169-57.jetstream-cloud.org/",
+    "logo_uri":"https://js-169-57.jetstream-cloud.org/",
+    "application_type":"web",
+    "comment":"Custos super tenant for production"
+}
+```
+
+You should get a response:
+
+```
+{
+    "client_id": "custos-wf6j89o3av92g578bmnu-10000001",
+    "client_secret": "ONm71cEMHzZ3N85KV0S1mJSAS8Ae4wNpUPIw0SWT",
+    "is_activated": false,
+    "client_id_issued_at": 1651858886000,
+    "client_secret_expires_at": 0,
+    "registration_client_uri": "https://custos.scigap.org/apiserver/tenant-management/v1.0.0/oauth2/tenant?client_id=custos-wf6j89o3av92g578bmnu-10000001",
+    "token_endpoint_auth_method": "client_secret_basic",
+    "msg": "Use Base64 encoded clientId:clientSecret as auth token for authorization, Credentials are activated after admin approval"
+}
+```
