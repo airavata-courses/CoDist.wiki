@@ -144,10 +144,11 @@ The Master Domain: https://js-169-57.jetstream-cloud.org
 
 ![image](https://user-images.githubusercontent.com/30310911/167186827-b3f399d9-8e9b-4399-a799-b88985369a58.png)
 
+![image](https://user-images.githubusercontent.com/30310911/167213555-d719cbdc-1884-457b-bd4f-ffc040242932.png)
 
 
-You can send a POST request: https://js-169-57.jetstream-cloud.org:32649/tenant-management/v1.0.0/oauth2/tenant
-with the body
+You can send a POST request: 
+https://js-169-57.jetstream-cloud.org:32649/tenant-management/v1.0.0/oauth2/tenant with the body
 
 ```
 {
