@@ -1,2 +1,2 @@
-Video Link: https://iu.mediaspace.kaltura.com/media/t/1_h4ltpuyp
-Presentation Link:
+- Video Link: https://iu.mediaspace.kaltura.com/media/t/1_h4ltpuyp
+- Presentation Link: https://docs.google.com/presentation/d/1ON9Qg9lS1I8y2zrsd4WR8lQCdI6pKNY_8oCVrttEm0A/edit?usp=sharing
